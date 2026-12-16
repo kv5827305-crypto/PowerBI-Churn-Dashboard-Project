@@ -8,7 +8,8 @@ An interactive Customer Churn Analytics Dashboard built using Microsoft Power BI
 
 ## Dashboard Preview
 
-![Customer Churn Dashboard](PowerBI%20Customer%20Churn%20Dashboard.png)
+
+![Customer Churn Dashboard](./Churn-Dashboard.png)
 
 ## Key Metrics
 - Total Customers: 21K
